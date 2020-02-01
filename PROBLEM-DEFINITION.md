@@ -24,10 +24,38 @@
 |10|What other features are expected?|It should be able to switch the songs immediately|Function|
 
 ***
+### BASIC SURVEY AND REQUIREMENTS
+
+***
+
+|Observation from surveys|Requirements|
+|------------------------|------------|
+|Weight of the machine|It should be portable and light weight|
+|Number of operations|The machine should be able to function for at least 5-6 times|
+|Cost|Within minimum budget|
+|No. of tunes to be played|It should be able to play a minimum of 3 tunes|
+|Materials|Use of standard materials|
+
+***
+IDENTIFYING CLIENTS OBJECTIVES
+
+***
+|Sl. No.|Objectives|
+|-------|----------|
+|1|Musical bot for a xylophone|
+|2|Only necessary part is required|
+|3|The robot should be portable|
+|4|It should be user-friendly|
+
+**Problem definition 1.1 :**   _Design a mini musical bot for xylophone, which is portable and user-friendly._
+
+
+
 ### PROBLEM DEFINITION 
 ***
 **_To design a xylophone playing mini robot. It measures around 24cm * 14cm *10cm. The weight of the robot must be 1-2 Kg. Entire length of the xylophone must be covered. Three tunes must be played according to the users choice. Each tune should be played for about 2 minutes. The budget should not exceed Rs 3000._**
 
 ***
+
 
 
