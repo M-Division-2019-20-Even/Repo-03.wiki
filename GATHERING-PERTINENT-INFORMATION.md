@@ -89,11 +89,15 @@ The reason to build a robotic xylophone is because it is plain super awesome. Yo
 ### Local market places :
 1.Eleckzone : Near KLE Technological University, Vidyanagar, Hubli
 
-2.Tweaklabs : Over exploration lab, KLE Technological University campus, Hubli
+2.Tweaklabs : Above exploration lab, KLE Technological University campus, Hubli
 
 3.Sunil electronics : Durgadbail
 
-Online market places:
+***
+
+
+### Online market places:
+
 1.Amazon India
 
 2.Flipkart
