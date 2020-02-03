@@ -21,6 +21,13 @@
 |Total|-|19|37|0|10|19|
 ### The best concept selected is Design Idea:2
 
+## Justification
+|Design No.|Objectives|Score assigned|Justification|
+|----------|----------|--------------|-------------|
+|1|Safety|0|Both the datum and design 1 use almost the same components|
+|2|Ease of use|7|Design 1 is much easier to use as the datum has a belt drive and if the belt drive gets stuck, the bot does not work|
+|
+
 
 
 
