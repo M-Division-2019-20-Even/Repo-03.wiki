@@ -34,6 +34,13 @@
 ||Portability|10|As the datum has belt drives, it isn't that easy for portability as compared to the design 2|
 ||Use of standard parts|4|The design 2 uses much more simpler,compact and standard parts| 
 ||Cost|0|Both the datum and the design 2 require almost the similar parts|
+|3|Safety|0|-|
+||Ease of use|0|-|
+||Portability|0|-|
+||Use of standard parts|0|-| 
+||Cost|0|-|
+
+
 
 
 
