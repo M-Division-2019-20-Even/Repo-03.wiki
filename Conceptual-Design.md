@@ -24,8 +24,7 @@
 ## Justification
 |Design No.|Objectives|Score assigned|Justification|
 |----------|----------|--------------|-------------|
-|1|
-||Safety|0|Both the datum and design 1 use almost the same components|
+|1|Safety|0|Both the datum and design 1 use almost the same components|
 ||Ease of use|7|Design 1 is much easier to use as the datum has a belt drive and if the belt drive gets stuck, the bot does not work|
 ||Portability|10|As the datum has belt drives, it isn't that easy for portability as compared to the design 1|
 
