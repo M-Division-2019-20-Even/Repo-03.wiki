@@ -49,7 +49,7 @@
 ||Portability|5|As the datum has belt drives, it isn't that easy for portability as compared to the design 2|
 ||Use of standard parts|-4|Standard parts are not used in design 5 as compared to the datum| 
 ||Cost|4|As the datum requires belt drives, it is costlier to the design 5|
-
+---------------------------------------------------------------------------
 
 
 
