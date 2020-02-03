@@ -1,9 +1,17 @@
-# PUGH CHART
+# Objectives
 ## TABLE
-|SL NO|objectives|weightages|justification|
+|SL NO|Objectives|Weightages|Justification|
 |-----|----------|----------|-------------|
 |1.|safety|9|Utmost importance|
 |2.|Ease of use|7|To decrease human efforts|
 |3.|Portability|5|Safety is more important.This even if its not portable,it is manageable|
 |4.|Use of standard parts|4|Can be compromised over safety|
 |5.|Cost|2|Safety over cost is more important|
+
+# PUGH CHART 
+|Objectives|Weightages|Design 1|Design 2|Design 3|Design 4|Design 5|
+|----------|----------|--------|--------|--------|--------|--------|
+|safety|9|0|+|Datum|0|0|
+|Ease of use|7|+|++|Datum|+|++|
+
+ 
