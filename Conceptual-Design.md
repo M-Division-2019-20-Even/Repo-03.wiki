@@ -44,6 +44,13 @@
 ||Portability|5|As the datum has belt drives, it isn't that easy for portability as compared to the design 4|
 ||Use of standard parts|-4|Standard parts are not used in design 4 as compared to the datum| 
 ||Cost|2|As the datum requires belt drives, it is costlier compared to design 4|
+|5|Safety|0| Both the datum and design use same components and thus, equally safe|
+||Ease of use|14|Design 5 is much easier to use as the datum has a belt drive and if the belt drive gets stuck, the bot does not work|
+||Portability|5|As the datum has belt drives, it isn't that easy for portability as compared to the design 2|
+||Use of standard parts|-4|Standard parts are not used in design 5 as compared to the datum| 
+||Cost|4|As the datum requires belt drives, it is costlier to the design 5|
+
+
 
 
 
