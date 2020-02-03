@@ -11,16 +11,16 @@
 # PUGH CHART 
 |Objectives|Weightages|Design 1|Design 2|Design 3|Design 4|Design 5|
 |----------|----------|--------|--------|--------|--------|--------|
-|safety|9|0|+|Datum|0|0|
+|Safety|9|0|+|Datum|0|0|
 |Ease of use|7|+|++|Datum|+|++|
 |Portability|5|++|++|Datum|+|+|
 |Use of standard parts|4|0|+|Datum|-|-|
 |Cost|2|+|0|Datum|+|++|
-|+ Score|-|19|37|0|14|23|
-|- Score|-|0|0|0|-4|-4|
+|+Score|-|19|37|0|14|23|
+|-Score|-|0|0|0|-4|-4|
 |Total|-|19|37|0|10|19|
 ### The best concept selected is Design Idea:2
-
+----------------------------------------------
 ## Justification
 |Design No.|Objectives|Score assigned|Justification|
 |----------|----------|--------------|-------------|
