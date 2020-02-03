@@ -7,7 +7,7 @@
 |3.|Portability|5|Safety is more important.This even if its not portable,it is manageable|
 |4.|Use of standard parts|4|Can be compromised over safety|
 |5.|Cost|2|Safety over cost is more important|
-
+----------------------------------------------
 # PUGH CHART 
 |Objectives|Weightages|Design 1|Design 2|Design 3|Design 4|Design 5|
 |----------|----------|--------|--------|--------|--------|--------|
