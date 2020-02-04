@@ -50,7 +50,8 @@
 ||Use of standard parts|-4|Standard parts are not used in design 5 as compared to the datum| 
 ||Cost|4|As the datum requires belt drives, it is costlier to the design 5|
 ---------------------------------------------------------------------------
-
+#Designs
+![](https://user-images.githubusercontent.com/59997491/73722208-fa8ec000-474b-11ea-8a29-dba1db976e09.jpeg)
 
 
 
