@@ -100,6 +100,13 @@
 
 ![](https://user-images.githubusercontent.com/59868799/73723891-201dc880-4750-11ea-865a-247d0059064a.png)
 
+### MORPHOLOGICAL CHART
+
+![](https://user-images.githubusercontent.com/59868799/73724885-56f4de00-4752-11ea-9501-3d8efdd3010e.png)
+
+
+![](https://user-images.githubusercontent.com/59868799/73724898-5b20fb80-4752-11ea-937c-0df06df5def1.png)
+
 
 
 
