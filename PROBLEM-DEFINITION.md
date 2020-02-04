@@ -82,7 +82,7 @@
 |2|The user should be able to choose the tune|
 |3|It should be able to switch the songs immediately|
 |4|Indicate turning on/off of the bot|
-
+|5|Display tune being played|
 
 ***
 
