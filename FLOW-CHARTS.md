@@ -1,13 +1,14 @@
 # FLOW CHARTS
 ## SUBSYSTEM 1: ACTION SYSTEM
-
-![sub1](https://user-images.githubusercontent.com/59950081/79254242-13c99080-7ea2-11ea-9219-85056f31944c.png)
+![Untitled Diagram (1)](https://user-images.githubusercontent.com/59950081/79681804-b2574800-823a-11ea-8560-b55bc8c19a9b.jpg)
 
 ## SUBSYSTEM 2: MANUAL SYSTEM
-![sub3](https://user-images.githubusercontent.com/59950081/79254330-33f94f80-7ea2-11ea-928c-856d6da0f552.png)
+
+![SUBSYS_2](https://user-images.githubusercontent.com/59950081/79681847-37daf800-823b-11ea-9921-1991db3db00a.png)
+
 
 ## SUBSYSTEM 3: USER CHOICE
-![sub2](https://user-images.githubusercontent.com/59950081/79254438-5ab78600-7ea2-11ea-9028-ff598fc6e35e.png)
+![Flowchart (2)](https://user-images.githubusercontent.com/59950081/79681819-d155da00-823a-11ea-8f58-e44af6195d02.png)
 
 
 
