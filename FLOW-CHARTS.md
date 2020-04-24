@@ -1,6 +1,6 @@
 # FLOW CHARTS
 ## SUBSYSTEM 1: ACTION SYSTEM
-![Untitled Diagram (1)](https://user-images.githubusercontent.com/59950081/79681804-b2574800-823a-11ea-8560-b55bc8c19a9b.jpg)
+![zwala](https://user-images.githubusercontent.com/59950081/80251063-961c3680-8692-11ea-8c07-dcbc618bf506.jpg)
 
 ## SUBSYSTEM 2: MANUAL SYSTEM
 
