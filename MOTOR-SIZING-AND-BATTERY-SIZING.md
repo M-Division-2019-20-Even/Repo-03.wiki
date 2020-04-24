@@ -13,7 +13,7 @@ T=mg*D/2
 
  =0.05 x 0.16 x 50 x 0.6/2 x 9.8
 
-T=0.3136 kg-cm
+T=0.3136 N
 
  # BATTERY SIZING
 
