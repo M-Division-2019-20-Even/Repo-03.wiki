@@ -15,8 +15,6 @@ T=mg*D/2
 
 T=0.3136 kg-cm
 
-We will need 2 motors(METAL SERVOS) of about 350rpm.
-
  # BATTERY SIZING
 
 ## NOT APPLICABLE
