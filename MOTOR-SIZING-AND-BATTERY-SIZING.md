@@ -9,11 +9,12 @@ Motor Sizing:
 
 T=F*r
 
-T=mg*D/2
+T=m*g*D/2
+(approx mass of the foam board m=5027.2g,g=9.8m/s^2,diameter D=0.16m)
+ =5027.2 x 9.8 x 0.16/2
+Torque=4N
 
- =0.05 x 0.16 x 50 x 0.6/2 x 9.8
-
-T=0.3136 N
+ 
 
  # BATTERY SIZING
 
