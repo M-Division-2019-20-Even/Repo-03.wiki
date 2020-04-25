@@ -1,5 +1,5 @@
 # CIRCUIT DIAGRAMS
-##  SUBSYSTEM 1: MANUAL SYSTEM
+##  SUBSYSTEM 1: ACTION SYSTEM
 ![subsys1](https://user-images.githubusercontent.com/59950081/79364932-9e27f800-7f67-11ea-9b1e-704d156511a0.png)
 ## SUBSYSTEM 2: MANUAL SYSTEM
 ![subsys2](https://user-images.githubusercontent.com/59950081/79365028-ba2b9980-7f67-11ea-8392-b9c6a4a67619.png)
