@@ -11,7 +11,11 @@ T=F*r
 
 T=m*g*D/2
 (approx mass of the foam board m=5027.2g,g=9.8m/s^2,diameter D=0.16m)
+
+
  =5027.2 x 9.8 x 0.16/2
+
+
 Torque=4N
 
  
