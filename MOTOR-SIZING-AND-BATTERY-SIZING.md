@@ -9,14 +9,14 @@ Motor Sizing:
 
 T=F*r
 
-T=m*g*D/2
-(approx mass of the foam board m=5027.2g,g=9.8m/s^2,diameter D=0.16m)
+T=m*g*D/2 *factor of safety
+(approx mass of the foam board m=5027.2g,g=9.8m/s^2,diameter D=0.16m,factor of safety=1.5)
 
 
- =5027.2 x 9.8 x 0.16/2
+ =5027.2 x 9.8 x 0.16/2 x 1.5
 
 
-Torque=4 N.m
+Torque=6N.m
 
 
 
