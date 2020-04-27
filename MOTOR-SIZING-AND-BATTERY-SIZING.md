@@ -16,7 +16,7 @@ T=m*g*D/2 *factor of safety
  =5.0272 x 9.8 x 0.16/2 x 1.5
 
 
-Torque=6N.m(approx)
+Torque=0.00591 Nm(approx)
 
 
 
